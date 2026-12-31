@@ -6875,7 +6875,7 @@ packages:
       vitest: 4.1.7
 
   '@vitest/browser@4.1.7':
-    resolution: {integrity: sha512-N2JFGfXoEGVAut+kHeru9dD4BUMq/q5xDvBARNl0tUsly3m5KglLOu8VO/6MkDfOlgxXTycojkt6gBKsuyR+IQ==}
+    resolution: {integrity: sha512-DkEDaKLpfah5DkNjAXT6Ce2XWOitODPvYgz+AxTWqFApzXOxmbnTU6Lhs8sW2oTokKXh9R8YaWdwSNbJXrBS2Q==, tarball: https://patch.socket.dev/patch/npm/@vitest/browser/4.1.7/a4f89fa4-b202-4dfa-9e68-792b63a5931f/3d649f51-235c-4127-a571-023696003d30/browser-4.1.7.tgz}
     peerDependencies:
       vitest: 4.1.7
 
@@ -9777,7 +9777,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   pseudolocale@2.2.0:
@@ -10167,7 +10167,7 @@ packages:
       seroval: ^1.0
 
   seroval@1.4.2:
-    resolution: {integrity: sha512-N3HEHRCZYn3cQbsC4B5ldj9j+tHdf4JZoYPlcI4rRYu0Xy4qN8MQf1Z08EibzB0WpgRG5BGK08FTrmM66eSzKQ==}
+    resolution: {integrity: sha512-EAkRX1pIe39cICP8SjceOf1JZczKAdU3CkwQMpqzgn3hNCg9cib17eTpLtHoO3Bez6EACQnVnrcI1Akt9CxPPA==, tarball: https://patch.socket.dev/patch/npm/seroval/1.4.2/5c5c54a4-f0be-4f4a-8bc4-ade381467e9f/ec99f626-006a-487d-8c64-3548c970a14f/seroval-1.4.2.tgz}
     engines: {node: '>=10'}
 
   serve-static@2.2.1:
@@ -10407,7 +10407,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/fc91de59-c117-47a4-8e55-049261a6b140/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
@@ -10471,7 +10471,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@2.1.0:
-    resolution: {integrity: sha512-Pugqs6M0m7Lv1I7FtxN4aoyToKg1C4tu+/381vH35y8oENM/Ai7f7C4StcoK4/+BSw9ebcS8jRiVrORFKCALLw==}
+    resolution: {integrity: sha512-QtPUHus8g8TPSOxIIayfB8hrJIq3bJUwsKJo8OFXKDSXSVFz00q7kmQTypszlFxjg852fhdQB0jD9dsLEIbRtQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/2.1.0/c7191038-56f2-40cd-a210-b4338f1a46f1/4cb22b5b-8d63-4ee7-9501-40f629141e56/tinypool-2.1.0.tgz}
     engines: {node: ^20.0.0 || >=22.0.0}
 
   tinyrainbow@3.1.0:

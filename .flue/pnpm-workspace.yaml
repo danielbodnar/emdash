@@ -12,3 +12,4 @@ allowBuilds:
   "node-liblzma": false
   protobufjs: false
   sharp: false
+trustLockfile: true
