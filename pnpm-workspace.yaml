@@ -151,3 +151,4 @@ catalog:
   vitest: ^4.1.5
   wrangler: ^4.95.0
   zod: ^4.4.1
+trustLockfile: true
